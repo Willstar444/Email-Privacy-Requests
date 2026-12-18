@@ -74,16 +74,16 @@ Python is usually already installed. You may need the window toolkit – open a 
 
 ## Step 3 – Download and set up the app
 
-1. Click **Releases** on the right of this page (or the **v1.8** link under it).
-2. Under **Assets**, click **PrivacyRequests_v1.8.zip** to download it.
+1. Click **Releases** on the right of this page (or the **v2.0** link under it).
+2. Under **Assets**, click **PrivacyRequests_v2.0.zip** to download it.
 3. Make a folder somewhere you'll keep it, e.g. **Documents → Email Privacy Requests**.
-4. Unzip the download into that folder. You'll get a folder called **PrivacyRequests_v1.8**.
+4. Unzip the download into that folder. You'll get a folder called **PrivacyRequests_v2.0**.
 5. Start the app – pick one:
-   - **Quick:** open the **PrivacyRequests_v1.8** folder and double-click **app.pyw**.
+   - **Quick:** open the **PrivacyRequests_v2.0** folder and double-click **app.pyw**.
    - **Desktop shortcut (once only):** double-click **Make_Icon.pyw**. A **Privacy Requests** icon appears on your Desktop and in the Start menu – from then on, just click that icon.
    - **Mac / Linux:** open **Terminal**, type `python3 ` (with a space after it), drag **app.pyw** (to start the app) or **Make_Icon.pyw** (to make the shortcut) into the Terminal window, and press **Enter**. On Mac the shortcut appears in your Applications folder and on the Desktop; on Linux in your apps menu.
 
-> **Updating later:** unzip the new version (e.g. `PrivacyRequests_v1.9`) into the same folder, next to the old one. The same icon always opens the newest version, and your list of companies is kept.
+> **Updating later:** unzip the new version (e.g. `PrivacyRequests_v2.1`) into the same folder, next to the old one. The same icon always opens the newest version, and your list of companies is kept.
 
 ---
 
@@ -97,15 +97,16 @@ Python is usually already installed. You may need the window toolkit – open a 
 |---|---|
 | **✓** | Tick box – tick the companies you want to email |
 | **Company** | Name used in the email (double-click to change it) |
+| **Local** | ✓ = the company's web address ends with your local ending (e.g. `.com.au` for **.au**). Choose your ending with the **.au** button at the top. Wrong? Right-click → **Mark as local** / **Mark as overseas** (e.g. kogan.com is Australian) |
 | **Email to** | Where the email will go (`+2` = 2 CC addresses). The app also reads the email text (signatures, footers) and prefers addresses like privacy@, support@ or help@ over a staff member's own address, who may have left. Right-click → **Find email** to choose addresses, or double-click to type one |
 | **Emails** | How many emails they've sent you |
 | **First / Last** | Dates of their first and latest email |
 | **Customer** | How many purchase emails were found (orders, invoices, receipts, shipping, bookings, refunds, accounts…). Any number = they likely hold your name, address or payment details |
-| **Status** | Which email you sent and when – **AU** (Australian) or **World** (worldwide), e.g. `AU 18 Dec` |
+| **Status** | Which email you sent and when – **AU** (Australian) or **World** (worldwide), e.g. `AU 18 Dec`. Companies you've sent to show in **green**, and stay green next time you open the app |
 
 **Tips**
 - Hover over any heading or button for a short explanation.
-- The list starts with companies you **bought from but rarely hear from** (the ones most worth emailing). Companies you use a lot, like Amazon, sit lower down.
+- **Local** companies are listed first. Then the list starts with companies you **bought from but rarely hear from** (the ones most worth emailing). Companies you use a lot, like Amazon, sit lower down.
 - Click a heading to sort by it; click it again to reverse the order.
 - Right-click a heading to show, hide or move columns; drag a heading to move it.
 
@@ -129,8 +130,9 @@ Can't find one? Click **Search Google** in that window, then double-click the co
 ## Step 6 – Send the emails
 
 1. Choose your email service with the button next to **Send World** (**Gmail**, **Outlook (Hotmail)**, **Yahoo** or **Thunderbird**), and make sure you're signed in to it – in Chrome for Gmail / Outlook / Yahoo, or in the Thunderbird app.
-2. Tick the companies you want.
-3. Click **Send AU** for Australian companies, or **Send World** for overseas companies.
+2. Click **Tick → Local**, then **Send AU** (the Australian email goes to your local companies).
+3. Then click **Tick → Overseas**, then **Send World** (the worldwide email goes to everyone else).
+   You can also tick companies one by one, or use **Tick → All** / **None**. Only companies not emailed yet get ticked.
 4. One email opens per company (a Chrome tab, or a Thunderbird window), already filled in with the company's name.
 5. Check each one (make sure the **From** line is the right Gmail account), then press **Send**.
 
